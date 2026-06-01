@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🤪 ChatterBox AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="header">
+        <h1>🤪 ChatterBox AI</h1>
+        <p>Powered by Mistral • Built by Ankita Ganguly • Full of opinions • Occasionally useful</p>
+    </div>
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="input-area">
+    <input type="text" id="message" placeholder="Type your message...">
+    <button id="send-btn">Send</button>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+
